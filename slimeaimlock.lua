@@ -1,3 +1,4 @@
+
 -- slime nigger aimlock boi
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
