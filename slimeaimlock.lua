@@ -1,9 +1,5 @@
 
---==================================================
--- SLIME AIM LOCK v2.0
--- Roblox Studio | LocalScript
---==================================================
-
+-- slime nigger aimlock boi
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local UserInputService = game:GetService("UserInputService")
@@ -13,7 +9,7 @@ local Camera = workspace.CurrentCamera
 
 local Gui = script.Parent
 
--- SETTINGS
+-- settings like a goodboy rajapendek is gay
 local Enabled = false
 local Mode = "Nearest"
 local SelectedPlayer = nil
@@ -22,18 +18,13 @@ local Smoothness = 0.15
 local Highlight = nil
 local Connections = {}
 
---==================================================
--- COLORS
---==================================================
-
+-- Colors of raja dih
 local GREEN = Color3.fromRGB(50, 255, 110)
 local DARK = Color3.fromRGB(13, 30, 20)
 local PANEL = Color3.fromRGB(24, 55, 35)
 local WHITE = Color3.fromRGB(220, 255, 225)
 
---==================================================
--- MAIN GUI
---==================================================
+-- raja is gay creating da frame for my gui Boi
 
 local Main = Instance.new("Frame")
 Main.Name = "Main"
@@ -51,9 +42,7 @@ Stroke.Color = GREEN
 Stroke.Thickness = 2
 Stroke.Parent = Main
 
---==================================================
--- DRAGGABLE UI
---==================================================
+-- make raja dick dragable
 
 local Dragging = false
 local DragStart
@@ -103,9 +92,7 @@ UserInputService.InputEnded:Connect(function(Input)
 
 end)
 
---==================================================
--- UI CREATOR
---==================================================
+-- creator of UI agarvvvvvvvvvalt owner of raja which have small dick 
 
 local function CreateButton(Name, Text, Position, Size)
 
@@ -129,9 +116,7 @@ local function CreateButton(Name, Text, Position, Size)
 
 end
 
---==================================================
--- TITLE
---==================================================
+-- title of My Turkey 😎 
 
 local Title = Instance.new("TextLabel")
 Title.Size = UDim2.new(1, 0, 0, 48)
@@ -142,9 +127,7 @@ Title.TextSize = 20
 Title.Font = Enum.Font.GothamBlack
 Title.Parent = Main
 
---==================================================
--- BUTTONS
---==================================================
+-- button a bit down syndrome Maji love dick
 
 local AimToggle = CreateButton(
     "AimToggle",
@@ -174,9 +157,7 @@ local PlayerListButton = CreateButton(
     UDim2.new(1, -30, 0, 38)
 )
 
---==================================================
--- PLAYER LIST
---==================================================
+-- player list lol bro if arcane a skid he would say leaderboard like a dumb ass bitch NIGGER LEADERBOARD IS FUCKING LEADERSTATS YOU MAKE A NEW INSTANCE CALL FOLDER BITCH 
 
 local Search = Instance.new("TextBox")
 Search.Size = UDim2.new(1, -30, 0, 32)
@@ -215,9 +196,7 @@ Padding.PaddingLeft = UDim.new(0, 5)
 Padding.PaddingRight = UDim.new(0, 5)
 Padding.Parent = List
 
---==================================================
--- HIGHLIGHT
---==================================================
+--HIGH LIGHT RAJA PUSIO
 
 local function UpdateHighlight(Target)
 
@@ -240,9 +219,7 @@ local function UpdateHighlight(Target)
 
 end
 
---==================================================
--- PLAYER SELECTION
---==================================================
+-- select player duh don't select raja he is my husband duh
 
 local function SelectPlayer(Target)
 
@@ -253,9 +230,7 @@ local function SelectPlayer(Target)
 
 end
 
---==================================================
--- PLAYER LIST REFRESH
---==================================================
+-- refresh MY marriage with my GF IM CRINE SHE BROKE UP WITH ME I HAVE 10 FUCKING EX NOW 😭 
 
 local function RefreshList()
 
@@ -319,9 +294,7 @@ local function RefreshList()
 
 end
 
---==================================================
--- NEAREST / FARTHEST
---==================================================
+-- uh nearest and farthest DONT FUCKING ASK BITCH NIGGER JUST USE HUMANOIDROOTPART BITCH TO FIND PLAYERS SKIDDER ARCANE
 
 local function FindTarget()
 
@@ -376,9 +349,7 @@ local function FindTarget()
 
 end
 
---==================================================
--- MODE BUTTONS
---==================================================
+-- making A fucking modes bitch
 
 Nearest.MouseButton1Click:Connect(function()
 
@@ -407,9 +378,7 @@ end)
 
 Search:GetPropertyChangedSignal("Text"):Connect(RefreshList)
 
---==================================================
--- AIM TOGGLE
---==================================================
+-- toggle raja dih hard
 
 AimToggle.MouseButton1Click:Connect(function()
 
@@ -430,9 +399,7 @@ AimToggle.MouseButton1Click:Connect(function()
 
 end)
 
---==================================================
--- CAMERA SPECTATING
---==================================================
+-- uh idk I forgot it Like RunService heartbreak heart beat shit OH I REMEMBER IT THE LOCK CAMERA OMG IM DUMB I'm just joking I know everything 
 
 RunService:BindToRenderStep(
     "SlimeCamera",
@@ -473,9 +440,7 @@ RunService:BindToRenderStep(
     end
 )
 
---==================================================
--- PLAYER EVENTS
---==================================================
+-- understand the codes and quit skid GNG IT PLAYER EVENT NIGGER 
 
 Players.PlayerAdded:Connect(RefreshList)
 
@@ -492,9 +457,7 @@ Players.PlayerRemoving:Connect(function(Target)
 
 end)
 
---==================================================
--- INITIALIZE
---==================================================
+-- raja got the small dick so it invisible here da list 😎 
 
 List.Visible = false
 Search.Visible = false
